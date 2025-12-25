@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Kniffel.vcxproj" Id="e918cb42-f67d-4fe8-ba39-266c0aad5457" />
+</Solution>
